@@ -20,7 +20,7 @@ While I have a strong foundation in Excel, my core passion lies in data analysis
 
 ---
 
-## 💻 Tech Stacks & Tools
+## 💻 Tech stack & Tools
 
 | Data Analysis      | Databases | Languages | IDEs/Editors
 |--------------------|------------|----------|---------------
